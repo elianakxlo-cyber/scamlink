@@ -1,1 +1,1 @@
-# scamlink
+# index.html
